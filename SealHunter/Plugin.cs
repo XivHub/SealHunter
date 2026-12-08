@@ -57,7 +57,7 @@ namespace SealHunter
         public static TaskManager TaskManager { get; private set; } = null!;
         public static DevTelemetry Telemetry { get; private set; } = null!;
 
-        /// <summary>Shared across every XIV Hub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
+        /// <summary>Shared across every XivHub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
         public static HubThemeConfigService ThemeConfig { get; private set; } = null!;
 
         public Configuration Configuration { get; init; }

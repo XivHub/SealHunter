@@ -16,5 +16,5 @@ The build writes `SealHunter.dll` and a packaged `latest.zip` under `SealHunter/
 ## Publish
 
 Bump `<Version>` in `SealHunter/SealHunter.csproj` so Dalamud sees an update, then run `publish-plugin` from the repo
-root. It builds Release and replaces SealHunter's entry in the XIV Hub `pluginmaster.json`, leaving the
+root. It builds Release and replaces SealHunter's entry in the XivHub `pluginmaster.json`, leaving the
 other plugins alone.
